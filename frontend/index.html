@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SnapLink — URL Shortener</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <div class="logo">Snap<span>Link</span></div>
+  <div class="badge">URL Shortener</div>
+</header>
+
+<div class="main">
+  <div class="hero">
+    <h1>Shorten any URL instantly</h1>
+    <p>Paste a long link, get a short one. Track your clicks in real time.</p>
+  </div>
+
+  <div class="card">
+    <div class="input-row">
+      <input type="text" class="url-input" id="urlInput" placeholder="https://your-very-long-url.com/goes/here" />
+      <button class="btn btn-primary" id="shortenBtn">
+        ✂ Shorten
+      </button>
+    </div>
+    <div class="alias-row">
+      <span class="alias-prefix">snaplink.io/</span>
+      <input type="text" class="alias-input" id="aliasInput" placeholder="custom-alias (optional)" />
+    </div>
+    <div class="loading-spinner" id="loadingSpinner">
+      <div class="spin"></div>
+      <span>Generating short link…</span>
+    </div>
+    <div class="result-box" id="resultBox">
+      <div class="result-label">✓ Link created!</div>
+      <div class="result-link-row">
+        <span class="result-link" id="resultLink"></span>
+        <button class="btn btn-ghost btn-sm" id="copyResultBtn">Copy</button>
+      </div>
+    </div>
+    <div class="error-box" id="errorBox"></div>
+  </div>
+
+  <div class="stats-row">
+    <div class="stat-card">
+      <div class="stat-num" id="statTotal">0</div>
+      <div class="stat-label">Links Created</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num" id="statClicks">0</div>
+      <div class="stat-label">Total Clicks</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num" id="statTop">—</div>
+      <div class="stat-label">Top Link Clicks</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="section-title">
+      Your Links
+      <span class="count-badge" id="linkCount">0 links</span>
+    </div>
+    <div id="linkList"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
