@@ -1,7 +1,7 @@
 // SnapLink - Frontend App Logic
 // In production, replace API_BASE with your deployed backend URL
 
-const API_BASE = 'http://127.0.0.1:5000/api/url';
+const API_BASE = 'https://snaplink-no4t.onrender.com/api/url';
 
 // ── DOM references ──────────────────────────────────────────────────────────
 const urlInput     = document.getElementById('urlInput');
